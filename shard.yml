@@ -1,0 +1,10 @@
+name: ara5006
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stop Motion Organizer — stop motion organizer with cards, collections, records and shared responsibilities (ARA 5006, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5006:
+    main: src/main.cr
